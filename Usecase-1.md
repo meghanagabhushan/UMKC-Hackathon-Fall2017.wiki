@@ -6,25 +6,27 @@
 
 ## Problem statement:
 
-Car mileage has been one of the statistics car owners have been using
+Car mileage is one of the statistics car owners use.
 
-As newer cars come with such features, we can develop an app which can be used by older cars
+Because newer cars come with such features, we can develop an app that can be used by older cars.
 
-It can give users the way to calculate their car mileage base on the car driven and gas added to the car
+It can give users a way to calculate their car mileage based on the car driven and the gas added to the car.
+
 
 ## Features
 
-1.  The app should have the functionality to input gas fill up by users. Gas fill up can be a full tank or partial
+a)	App should have the functionality to input the gas fill up by users. Gas fill up can be a full or partial tank
 
-2. Miles traveled need to be measured or provide entries. Feel free to innovate by using google maps API's to calculate miles traveled
+b)	Miles travelled need to be either measured or provide entries. Feel free to innovate by using google maps API’s to calculate miles travelled
 
-3. Mileage calculations need to be stored and show graphics per month or time-frame
+c)	Mileage calculations need to be stored and show graphics either monthly or time-frame
 
-4. You can store data on any freely available cloud platform or local
+d)	You can store data on any freely available cloud platform or locally
 
-You can have multiple screens such as Show mileage, add gas, update gas, add miles, update miles or feel free to add your own screens
+You can have multiple screens such as show mileage, add gas, update gas, add miles, update miles, or feel free to add your own screens.
 
-Feel free to use any mobile OS 
+Feel free to use any mobile OS of your choice
+
 
 Note 👍  Additional points for innovation
 
