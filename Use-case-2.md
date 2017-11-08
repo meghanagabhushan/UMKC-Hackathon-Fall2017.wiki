@@ -1,1 +1,1 @@
-Usecase-2
+Use case-2
