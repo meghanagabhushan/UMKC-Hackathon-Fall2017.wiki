@@ -1,4 +1,4 @@
-UMKC Hackthon Fall'17
+# UMKC Hackthon Fall'17
 Professor Dr Yug Yung Lee
 Organisers:
 Megha Nagabhushan
