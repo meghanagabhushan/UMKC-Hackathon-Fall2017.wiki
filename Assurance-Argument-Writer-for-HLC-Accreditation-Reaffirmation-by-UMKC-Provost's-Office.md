@@ -1,4 +1,4 @@
-**Use case id: 4**
+**Use case id: 4-PR-ArgumentWriter**
 
 **Title: Assurance Argument Writer for HLC Accreditation Reaffirmation by UMKC Provost's Office**
 
@@ -38,7 +38,11 @@ c. Members would be able to access and open the file within the browse/search re
 
  2. The tool will need to control values for department and HLC category and related assumed practices. Admins will need to be able to maintain value lists for those fields. Bonus points for analytics functionality (# documents by department, category, and year). 
 
-### Evaluation criteria: The winning tool will one that meets all of the document submission, retrieval, and taxonomy criteria.
+### Evaluation criteria: 
+
+The winning tool will one that meets all of the document submission, retrieval, and taxonomy criteria.
 
 Note 👍  Additional points for innovation
+
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/Propel.png)
 
