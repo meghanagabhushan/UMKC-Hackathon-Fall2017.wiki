@@ -1,4 +1,4 @@
-**Use case id: 1**
+**Use case id: 1-HR-MileageCalculator **
 
 **Title: Car Gas Mileage Calculator Mobile App by H&R Block**
 
@@ -27,6 +27,7 @@ You can have multiple screens such as show mileage, add gas, update gas, add mil
 
 Feel free to use any mobile OS of your choice
 
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/HR.png)
 
 Note 👍  Additional points for innovation
 
