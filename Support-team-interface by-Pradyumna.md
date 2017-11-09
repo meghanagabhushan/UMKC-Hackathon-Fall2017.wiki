@@ -1,4 +1,4 @@
-**Use case id: 1**
+**Use case id: 9-GP-SupportTeam**
 
 **Title: Support team interface by Pradyumna**
 
@@ -39,7 +39,7 @@ Chatbot: Sure, may I get your phone or email?  (follow-up question)
 User: You can contact me at 9999999999
 Chabot: Sure, have a nice day.
 
-
-
 Note 👍  Additional points for innovation
+
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/GPC.png)
 
