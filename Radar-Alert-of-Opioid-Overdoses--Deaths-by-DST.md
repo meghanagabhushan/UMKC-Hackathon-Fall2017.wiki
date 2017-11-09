@@ -2,7 +2,7 @@
 
 **Title: Radar Alert of Opioid Overdoses/ Deaths by DST**
 
-**Presenter:  Katy  from DST**
+**Presenter:  Katy Howard from DST**
 
 ### “Oware Radar” App - use data to build an awareness app:
 
