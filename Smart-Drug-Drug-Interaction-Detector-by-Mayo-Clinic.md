@@ -1,22 +1,22 @@
-**Use case id: 8**
+**Use case id: 8-MA-DrugInteraction**
 
 **Title: Smart Drug-Drug Interaction Detector by Mayo Clinic**
 
 **Presenter:  Fiechen from Mayo Clinic**
 
-## Problem statement:
+### Problem statement:
 
-•Drug-Drug interaction may decrease how well your medications work, may increase the side effects, or even increase the blood level and possible toxicity
+     •Drug-Drug interaction may decrease how well your medications work, may increase the side effects, or even increase the blood level and possible toxicity
 
-•Find drug-drug interactions have a significant meaning in clinical practice
+     •Find drug-drug interactions have a significant meaning in clinical practice
 
-•Many drug-drug interactions are hidden in free-text literature
+     •Many drug-drug interactions are hidden in free-text literature
 
-## Objective:
+### Objective:
 
-Implement a Smart DDI system that is able to mine drug-drug interaction from PubMed literature.
+   Implement a Smart DDI system that is able to mine drug-drug interaction from PubMed literature.
 
-## Functions
+### Functions
 
 ### 1.	Named Entity Recognition
 
@@ -41,28 +41,25 @@ Example:
 
 ### 3.	Visualize the drug network
 
-	.Link different drugs mined from one or more pieces of literature by co-occurrence, you can use nodes to represent each drug and edges to represent their associations
+	 .Link different drugs mined from one or more pieces of literature by co-occurrence, you can use nodes to represent each drug and edges to represent their associations
 
-        .d3.js can be used
+     .d3.js can be used
 
 Example
 
 ![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F2.png)
 
-
 ### 4.	Drug-Drug Interaction
 
-	. Co-occurrence of drugs in one work of literature cannot guarantee the positive interaction between them. Try to figure out which two drugs have real interactions
+	.Co-occurrence of drugs in one work of literature cannot guarantee the positive interaction between them. Try to figure out which two drugs have real interactions
 
-       .Drug interaction API: https://rxnav.nlm.nih.gov/InteractionAPIs.html#
+     .Drug interaction API:
 
+             https://rxnav.nlm.nih.gov/InteractionAPIs.html#
 Example
 
 ![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F3.png)
 
 Note 👍  Additional points for innovation
 
-References:
-https://developers.google.com/maps/documentation/distance-matrix
-
-![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/download.png)
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/mayo.png)
