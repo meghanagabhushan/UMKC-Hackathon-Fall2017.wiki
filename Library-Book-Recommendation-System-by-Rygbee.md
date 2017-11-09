@@ -1,8 +1,8 @@
 **Use case id: 6**
 
-**Title: Library Book Recommendation System by Rygbee **
+**Title: Library Book Recommendation System by Rygbee**
 
-**Presenter:  Vijay Walunj from H&R block**
+**Presenter:  Souresh Dasgupta founder of H&R Rygbee**
 
 Application Specifications:
 
@@ -28,3 +28,6 @@ f)	It will be great if the results are semantic in nature
 
 
 e.g.: If I search/high-rate/share a book on "Applications of Neural Network", then books of the title "Support Vector Machines in Computer Vision" should also be recommended by the system.
+
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/Rygbee.png)
+
