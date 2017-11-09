@@ -4,11 +4,14 @@
 
 **Presenter:  Manikanta Maddula/Rashmi Tripati**
 
-Problem Statement: Most of the time a patient needs to visit a doctor, but not on an urgent basis because the disease is not on a serious level. For infections of a small magnitude it will be really helpful if a patient gets a platform where one can consult with the doctor through mobile webcam and get their medications. This will, in turn, save time for the patient.
+### Problem Statement: 
+
+Most of the time a patient needs to visit a doctor, but not on an urgent basis because the disease is not on a serious level. For infections of a small magnitude it will be really helpful if a patient gets a platform where one can consult with the doctor through mobile webcam and get their medications. This will, in turn, save time for the patient.
  
 Build a mobile application that provides a platform for meetings between a doctor and patient, as per the doctor’s availability and at the patient’s  convenience"    
  
-Features :
+### Features :
+
 Design a website or a mobile application for doctor appointments.
 
 Both doctors and patients should be able to login and get different views.
