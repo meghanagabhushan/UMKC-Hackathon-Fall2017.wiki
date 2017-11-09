@@ -15,6 +15,7 @@ There are two main interactions for the tool. Document Submission:
 1. A form that will allow UMKC committee members to submit documents. It should be able to handle different types of documents, such as text, doc, pdf, image, and spreadsheet. UMKC committee members should also be able to provide descriptive information that includes department, document name, document year, HLC category, justification, and submitter. 
 
 2. Upon submission, the tool will do the following: 
+
      a. Programmatically rename the file to department_documentname_year. 
 
      b. Save the file to the appropriate HLC category. 
