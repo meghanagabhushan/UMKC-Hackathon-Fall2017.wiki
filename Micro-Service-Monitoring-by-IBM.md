@@ -1,8 +1,8 @@
-**Use case id: 1**
+**Use case id: 3-IB-Microservice**
 
 **Title: Micro Service Monitoring by IBM**
 
-**Presenter: Paul from IBM**
+**Presenter: Paul John from IBM**
 
 ## Problem statement:
 
