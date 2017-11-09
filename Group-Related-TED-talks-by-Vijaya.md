@@ -1,4 +1,4 @@
-**Use case id: 1**
+**Use case id: 15-UM-TedTalks**
 
 **Title: Group-Related TED talks by Vijaya**
 
@@ -38,4 +38,5 @@ Additional points for innovation
 
 References: 1. "TED profile". Mashable.com. June 27, 2011. Retrieved December 20, 2014. 2. "TED reaches its billionth video view!". TED Blog. November 13, 2012. Retrieved December 20, 2014.
 
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/SCE.png)
 
