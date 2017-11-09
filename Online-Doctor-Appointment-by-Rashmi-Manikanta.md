@@ -1,8 +1,8 @@
-**Use case id: 1**
+**Use case id: 11-CU-DoctorAppointment**
 
 **Title: Online Doctor Appointment by Rashmi/Manikanta**
 
-**Presenter:  Vijay Walunj from H&R block**
+**Presenter:  Manikanta Maddula/Rashmi Tripati**
 
 Problem Statement: Most of the time a patient needs to visit a doctor, but not on an urgent basis because the disease is not on a serious level. For infections of a small magnitude it will be really helpful if a patient gets a platform where one can consult with the doctor through mobile webcam and get their medications. This will, in turn, save time for the patient.
  
@@ -20,3 +20,5 @@ Patient should have the option to select a hospital based on the type of doctor,
 Platform for a meeting between a patient and doctor via a webcam and getting proper consultation on medications.
 
 Platform should also provide messaging capabilities between the doctor and the patient for any quick questions/advice.
+
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/SCE.png)
