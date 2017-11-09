@@ -15,13 +15,13 @@ It can give users a way to calculate their car mileage based on the car driven a
 
 ## Features
 
-a)	App should have the functionality to input the gas fill up by users. Gas fill up can be a full or partial tank
+      a)App should have the functionality to input the gas fill up by users. Gas fill up can be a full or partial tank
 
-b)	Miles travelled need to be either measured or provide entries. Feel free to innovate by using google maps API’s to calculate miles travelled
+      b) Miles travelled need to be either measured or provide entries. Feel free to innovate by using google maps API’s to calculate miles travelled
 
-c)	Mileage calculations need to be stored and show graphics either monthly or time-frame
+      c) Mileage calculations need to be stored and show graphics either monthly or time-frame
 
-d)	You can store data on any freely available cloud platform or locally
+      d) You can store data on any freely available cloud platform or locally
 
 You can have multiple screens such as show mileage, add gas, update gas, add miles, update miles, or feel free to add your own screens.
 
