@@ -2,7 +2,7 @@
 
 **Title: Support team interface by Pradyumna**
 
-** Presenter:  Pradyumna **
+**Presenter:  Pradyumna**
 
 ## Motivation:
 Abiding by the 80-20 rule, 80% of the time any support person answers the same questions. So to help them, we need to have a Chatbot that works hand in hand with the support person.
