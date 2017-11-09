@@ -1,4 +1,4 @@
-**Use case id: 1-HR-MileageCalculator **
+**Use case id: 1-HR-MileageCalculator**
 
 **Title: Car Gas Mileage Calculator Mobile App by H&R Block**
 
