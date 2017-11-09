@@ -1,19 +1,21 @@
-**Use case id: 2**
+**Use case id: 5-DS-RadarAlert**
 
-**Title: Radar Alert of Opioid Overdoses/ Deaths by DST **
+**Title: Radar Alert of Opioid Overdoses/ Deaths by DST**
 
 **Presenter:  Katy  from DST**
 
-“Oware Radar” App - use data to build an awareness app:
+### “Oware Radar” App - use data to build an awareness app:
 
 A Web-based- drag-and-drop UI to give police, EMR’s and pharmacies showing areas in KC for high usage of opioids.
 Analyze account demographic information on deaths of opioid deaths as well as overdose.
 
 Search social media looking for opioid keyword searches, Narcan parties, etc.
 
-Visualization: opioid overdoses/deaths in KC area; population/demographics; heat maps
+### Visualization: 
 
-References:
+opioid overdoses/deaths in KC area; population/demographics; heat maps
+
+### References:
 
 https://data.kcmo.org/Health/Opioid-and-Heroin-Overdoses/b37r-t7rh/data
 
