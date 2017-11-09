@@ -1,8 +1,8 @@
-Motivation: 
+### Motivation: 
 
 Recruiters receive a lot of resumes every day. There is a need for an application that should be able to process these resume documents and shortlist them based on some filters.
 
-Application: 
+### Application: 
 
 -	Provide an interface for the user to upload his/her resume
 
@@ -12,8 +12,14 @@ Application:
 
 -	The application should process all the documents in the box/drive and shortlist all those documents which match the filter
 
-For example, the resume containing the line “Java Developer, Wells Fargo [ June 2013 – July 2016]” should be shortlisted when I apply the filter - Skills: Java, experience: 3-5 years
+### For example:
+
+The resume containing the line “Java Developer, Wells Fargo [ June 2013 – July 2016]” should be shortlisted when I apply the filter - Skills: Java, experience: 3-5 years
 
 Use Natural Language Processing techniques to build the application
 
 The application should display the Name and Contact Details of the Retrieved Documents
+
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/SCE.png)
+
+
