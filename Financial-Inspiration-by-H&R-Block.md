@@ -16,13 +16,13 @@ Suppose if you buy one stock after some research and you want to share it with o
 
 Investments can be stocks, funds or real estate
 
-a)	Have a screen to load all the feeds
+     a)	Have a screen to load all the feeds
 
-b)	Add/Edit/Delete an investment post
+     b)	Add/Edit/Delete an investment post
 
-c)	Reply/follow an investment post
+     c)	Reply/follow an investment post
 
-d)	Set preferences on investment type such as stock, mutual funds, real estate.
+     d)	Set preferences on investment type such as stock, mutual funds, real estate.
 
 You can have multiple screens such as feeds, an input screen for a post, reply, preferences.
 Feel free to use any mobile OS / Web of your choice.
