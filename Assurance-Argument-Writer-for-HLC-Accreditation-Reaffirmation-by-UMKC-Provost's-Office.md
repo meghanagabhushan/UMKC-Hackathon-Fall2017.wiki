@@ -2,7 +2,7 @@
 
 **Title: Assurance Argument Writer for HLC Accreditation Reaffirmation by UMKC Provost's Office**
 
-**Presenter:  Alexis from UMKC Provost**
+**Presenter:  Alexis Petri from UMKC Provost**
 
 ### Problem statement:
 
