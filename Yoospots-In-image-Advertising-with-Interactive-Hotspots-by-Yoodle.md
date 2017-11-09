@@ -1,8 +1,8 @@
-**Use case id: 1**
+**Use case id: 7-YO-YooSpots**
 
-**Title: Yoospots-In-image Advertising with Interactive Hotspots by Yoodle **
+**Title: Yoospots-In-image Advertising with Interactive Hotspots by Yoodle**
 
-**Presenter:  Raj **
+**Presenter:  Raj Anantharaman**
 
 Application Specification:
 
@@ -15,3 +15,7 @@ Application Specification:
 4) The ability to capture impressions and clicks
 
 5) The ability to report in real time
+
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/YOOdle.png)
+
+
