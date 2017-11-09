@@ -1,8 +1,8 @@
 **Use case id: 1**
 
-**Title: Car Gas Mileage Calculator Mobile App by H&R Block**
+**Title: Micro Service Monitoring by IBM**
 
-**Presenter:  Vijay Walunj from H&R block**
+**Presenter: Paul from IBM**
 
 ## Problem statement:
 
@@ -11,27 +11,31 @@ Cloud services are embracing the concept of microservices, which Wikipedia defin
 
 ## Usecase
 
-1.	You are to design and implement a basic monitoring and notification system for a cluster of docker containers. Use docker compose to build a cluster with the following containers:
-nginx
-apache-httpd server
-postgres or mysql
+1.You are to design and implement a basic monitoring and notification system for a cluster of Docker containers. Use docker compose to build a cluster with the following containers:
+
+* nginx
+
+* apache-httpd server
+
+* postgres or mysql
 
 The monitoring code can reside either in its own container or outside the cluster.
 
 Requirements for monitoring application:
 
-20% Poll each docker container status every 5 minutes. Store the status of each in a timeseries database.
+a) 20% Poll each docker container status every 5 minutes. Store the status of each in a time series database.
 
-20% Maintain a history of the uptime data for at least 5 hours.
+b) 20% Maintain a history of the uptime data for at least 5 hours.
 
-20% Create a watcher application that queries the most recent value in your timeseries database for each container. Whenever one is reported down, "page" (send an email to) the on-duty engineer (you provide the email address) with a notification that "application x went down at 17:59:59 on November 5, 2017. Please investigate". For this use case, hard-code the on-duty engineer's contact info.
+c) 20% Create a watcher application that queries the most recent value in your time series database for each container. Whenever one is reported down, "page" (send an email to) the on-duty engineer (you provide the email address) with a notification that "application x went down at 17:59:59 on November 5, 2017. Please investigate". For this use case, hard-code the on-duty engineer's contact info.
 
-20% Your "alert" in (3) should include a link to a web service that will attempt to restart the docker container that went down. This will help someone away from their computer a chance to self-correct the issue. And if this "quick fix" were to not work for some reason, that's when the on-duty engineer would have to directly fix the problem.
+d) 20% Your "alert" in (3) should include a link to a web service that will attempt to restart the docker container that went down. This will help someone away from their computer a chance to self-correct the issue. And if this "quick fix" were to not work for some reason, that's when the on-duty engineer would have to directly fix the problem.
 
-10% A demo of your application. Show the collected data. Bring down a container and show that your monitoring application detects and reports the situation correctly.
-10% Documentation of your application. Document your workflow, design, and all external libraries or packages you used.
+e) 10% A demo of your application. Show the collected data. Bring down a container and show that your monitoring application detects and reports the situation correctly.
 
-Your application should be written in Java, Python, C, C++, C#, or Go. 
+f) 10% Documentation of your application. Document your workflow, design, and all external libraries or packages you used.
+
+f) Your application should be written in Java, Python, C, C++, C#, or Go. 
 
 Your code should be deployed on Linux, Windows, or Mac OS X. 
 
