@@ -1,4 +1,4 @@
-**Use case id: 2**
+**Use case id: 2-HR-FinancialInspiration**
 
 **Title: Financial Inspiration by H&R Block**
 
@@ -28,4 +28,6 @@ You can have multiple screens such as feeds, an input screen for a post, reply, 
 Feel free to use any mobile OS / Web of your choice.
 
 Note 👍  Additional points for innovation
+
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/HR.png)
 
