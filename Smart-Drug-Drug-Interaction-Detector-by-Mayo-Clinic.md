@@ -25,6 +25,9 @@ Implement a Smart DDI system that is able to mine drug-drug interaction from Pub
         •ChemSpot: https://github.com/rockt/ChemSpot
 
 Example:
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F01.png)
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F02.png)
+
 
 ### 2.	Drug Name Mapping
 
@@ -34,6 +37,8 @@ Example:
 
 Example:
 
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F1.png)
+
 ### 3.	Visualize the drug network
 
 	.Link different drugs mined from one or more pieces of literature by co-occurrence, you can use nodes to represent each drug and edges to represent their associations
@@ -41,6 +46,9 @@ Example:
         .d3.js can be used
 
 Example
+
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F2.png)
+
 
 ### 4.	Drug-Drug Interaction
 
@@ -50,7 +58,7 @@ Example
 
 Example
 
-
+![](https://github.com/meghanagabhushan/UMKC-Hackathon-Fall2017/blob/master/Images/F3.png)
 
 Note 👍  Additional points for innovation
 
