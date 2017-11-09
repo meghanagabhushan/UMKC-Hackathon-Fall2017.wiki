@@ -1,14 +1,14 @@
 **Use case id: 4**
 
-*Title: Assurance Argument Writer for HLC Accreditation Reaffirmation by UMKC Provost's Office*
+**Title: Assurance Argument Writer for HLC Accreditation Reaffirmation by UMKC Provost's Office**
 
-*Presenter:  Alexis from UMKC Provost*
+**Presenter:  Alexis from UMKC Provost**
 
-## Problem statement:
+### Problem statement:
 
 UMKC will need a tool that will manage the 1,500+ documents collected and used to support the university’s Higher Learning Commission Accreditation Reaffirmation process. Help us keep UMKC accredited! 
 
-Application Specifications: 
+### Application Specifications: 
 
 There are two main interactions for the tool. Document Submission: 
 
@@ -24,7 +24,7 @@ There are two main interactions for the tool. Document Submission:
 
      d. Organize the documents based on different categories such as submitter, academic unit or department, HLC category, type of document, etc. 
 
-## Document Retrieval: 
+### Document Retrieval: 
 
 1. Provide an interface for UMKC committee members to search for or browse submitted documents. 
 
@@ -34,7 +34,7 @@ b. Provide a search box to allow members to search for documents by keywords in 
 
 c. Members would be able to access and open the file within the browse/search results. 
 
-## Document taxonomies:
+### Document taxonomies:
 
  2. The tool will need to control values for department and HLC category and related assumed practices. Admins will need to be able to maintain value lists for those fields. Bonus points for analytics functionality (# documents by department, category, and year). 
 
